@@ -46,3 +46,17 @@ const prefixesByCode = {
   ['1']: ['US', '1'],
 };
 console.log(prefixesByCode)
+
+const items = [
+  { id: 1, name: "Item One", price: 10 },
+  { id: 2, name: "Item Two", price: 20 },
+  { id: 3, name: "Item Three", price: 30 },
+  { id: 4, name: "Item Four", price: 40 },
+  { id: 5, name: "Item Five", price: 50 }
+];
+
+const hashTable = {}
+
+items.forEach((item) => hashTable[item.name] = item)
+
+console.log(hashTable)
